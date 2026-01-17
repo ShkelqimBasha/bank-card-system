@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistemi i Kontrollit të Kartës Bankare</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Sistemi i Kontrollit të Kartës Bankare</h1>
+            <p>Verifikoni vlefshmërinë e kartave të kreditit duke përdorur algoritmin Luhn.</p>
+        </header>
+
+        <main>
+            <div class="card-input-section">
+                <div class="input-group">
+                    <label for="cardNumber">Numri i Kartës</label>
+                    <input type="text" id="cardNumber" placeholder="Shkruani numrin e kartës (p.sh. 4532...)" maxlength="25">
+                    <div id="cardIcon" class="card-icon"></div>
+                </div>
+                <button id="verifyBtn" class="primary-btn">Verifiko Kartën</button>
+            </div>
+
+            <div id="resultSection" class="result-section hidden">
+                <div id="statusIcon" class="status-icon"></div>
+                <h2 id="resultTitle">Rezultati</h2>
+                <p id="resultMessage">Mesazhi i rezultatit do të shfaqet këtu.</p>
+                
+                <div class="details-grid">
+                    <div class="detail-item">
+                        <span class="label">Lloji i Kartës:</span>
+                        <span id="cardType" class="value">-</span>
+                    </div>
+                    <div class="detail-item">
+                        <span class="label">Numri i Pastër:</span>
+                        <span id="cleanNumber" class="value">-</span>
+                    </div>
+                    <div class="detail-item">
+                        <span class="label">Algoritmi Luhn:</span>
+                        <span id="luhnStatus" class="value">-</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="info-section">
+                <h3>Rreth Algoritmit Luhn</h3>
+                <p>Algoritmi Luhn është një formulë e thjeshtë kontrolli që përdoret për të validuar një sërë numrash identifikimi. Ai zbulon gabime të thjeshta si shkrimi i gabuar i një shifre.</p>
+            </div>
+        </main>
+
+        <footer>
+            <p>&copy; 2026 Sistemi i Sigurisë Bankare</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
